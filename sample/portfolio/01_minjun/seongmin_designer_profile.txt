@@ -1,0 +1,90 @@
+PROFILE
+
+Name       ピョ ソンミン / Seongmin Pyo
+Phone       080-7570-7433
+E-mail      pyo7284268@gmail.com
+Site        https://www.behance.net/seongmin.pyo
+LinkedIn    https://www.linkedin.com/in/seongminpyo/
+
+Career
+
+2023 ~ 現在   Accenture Song Designer
+2020 ~ 2023   TwoTone Design Assistant (Intern)
+2021 ~ 2023   武蔵野美術大学 基礎デザイン学科
+2019 ~ 2021   日本大学芸術学部 デザイン学科
+
+Core Competencies
+
+- Generative AI Creative Production
+- AI Workflow & Tool Design
+- Digital content design
+- Design System Build
+- UX/UI Design
+
+Tools
+
+Figma, Photoshop, Illustrator, After Effects, Premiere Pro,
+ComfyUI, MidJourney, Runway, Google Antigravity, Notion
+ChatGPT, Claude, Gemini
+
+Projects
+
+2026年
+Unicharm Marketing AI 導入提案
+- 生成AIマーケティング活用提案をリードし、AI活用ユースケースを提示
+- AIガイドライン策定およびリスク検討を支援
+- 提案採択により生成AIマーケティングプロジェクト受注
+
+2025年
+HONDA Marketing AX Project
+- ComfyUIベースのマーケター向け画像生成ツール構築
+- 3Dデータと生成AIを組み合わせたビジュアル生成ワークフローを設計し、車両の変形を最小化
+- 生成AIを活用したマーケティングビジュアル制作
+
+Asahi AI Agent Project – マーケター向け生成AIツール開発
+- AI Agentからのユーザーインサイトを活用した商品パッケージ生成AIツールを設計
+- マーケター向けコンセプトビジュアル生成ツールを開発
+- 社員向けトレーニング/ツールの運用・保守支援
+
+2024年
+Coke ON App Design System
+- Photoshop > Figma移行に伴い、デザインシステム初期構築
+- Photoshop / Adobe XDの既存デザイン資産を統合し、コンポーネント124種・アイコン116種を体系化
+- すべての画面をデザインシステムベースで再設計、デザイン工数を80%削減
+- エンジニアと連携し、デザインシステムの導入・運用保守を支援
+
+MISUMI Sales Tool UI/UX Design
+- 価格・在庫情報を可視化する Dashboard UIデザイン
+
+大同生命インサイトセールス UXリサーチ
+- ユーザーインタビューを通じてニーズと課題を整理
+- ペルソナ作成とサービス改善に向けたインサイトを導出
+
+2023年
+Coca-Cola digital marketing content
+- SNS content design（Instagram, Tiktok, X）
+- Coke ON Campaign LP & Banners
+
+Coca-Cola × NewJeans Promotion
+- Promotion LP, Campaign LP
+- Drink Ticket, Banner Design
+
+2022年
+We BEAMS イメージ検索 UIデザイン
+- BEAMSのモバイルアプリWe BEAMSのイメージ検索機能 UIデザイン
+
+BEAMS 取り置き、取り寄せ UIデザイン
+- BEAMSのECサイトにおける取り置き、取り寄せ機能のUIデザイン
+
+Award
+
+2023年 武蔵野美術大学卒業制作展 優秀賞
+
+Activitie
+
+2025年 Designship 2025 パネルディスカッション登壇 - AI時代のデザイナーの葛藤と向き合い方
+2025年 第1回 韓国産業人力公団共催 長期メンタリングイベント メンター参加
+2025년 Mentree Japan メンター参加
+
+Behance
+https://www.behance.net/seongmin.pyo

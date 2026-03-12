@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seongmin Pyo | Designer & Creative Technologist</title>
+    <meta name="description" content="Seongmin Pyo — Designer & Creative Technologist. Generative AI, UX/UI, and Design System.">
+
+    <!-- Google Fonts: Inter (for headings) & Noto Sans (for body/japanese) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 커스텀 커서 -->
+    <div class="cursor-dot" id="cursor-dot"></div>
+    <div class="cursor-outline" id="cursor-outline"></div>
+
+    <!-- 사이드 네비게이션 가이드라인 -->
+    <div class="grid-guides">
+        <div class="guide-line"></div>
+        <div class="guide-line"></div>
+        <div class="guide-line"></div>
+        <div class="guide-line"></div>
+        <div class="guide-line"></div>
+    </div>
+
+    <!-- 헤더 / 네비게이션 -->
+    <header class="site-header" id="site-header">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="#hero">SEONGMIN PYO</a>
+            </div>
+            <nav class="main-nav">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#expertise" class="nav-link">Expertise</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            <a href="mailto:pyo7284268@gmail.com" class="btn-primary">Let's Talk</a>
+            
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-menu-btn" aria-label="Toggle Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- ===== HERO 섹션 ===== -->
+        <section class="section hero" id="hero">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="hero-label reveal-up">PORTFOLIO '26</div>
+                    <h1 class="hero-title reveal-up" style="transition-delay: 0.1s;">
+                        EXPLORING THE<br>
+                        FUTURE OF CREATIVITY <span class="text-gray">WITH AI & UI.UX</span>
+                    </h1>
+                    <p class="hero-desc reveal-up" style="transition-delay: 0.2s;">
+                        Generative AIとUX/UIデザインを強みとする 韓国人デザイナー Pyo Seongminです。
+                    </p>
+                    <div class="hero-actions reveal-up" style="transition-delay: 0.3s;">
+                        <a href="#projects" class="btn-solid">View Projects</a>
+                        <a href="#expertise" class="btn-outline">My Expertise</a>
+                    </div>
+                </div>
+            </div>
+            <!-- 하단 스크롤 인디케이터 -->
+            <div class="scroll-indicator">
+                <span class="scroll-text">Scroll Down</span>
+                <div class="scroll-line-container">
+                    <div class="scroll-line-fill"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== ABOUT & CAREER 섹션 ===== -->
+        <section class="section about" id="about">
+            <div class="container">
+                <div class="grid-2 about-wrapper">
+                    
+                    <!-- Left: Profile -->
+                    <div class="about-profile reveal-up">
+                        <h2 class="section-title">About Me</h2>
+                        <div class="profile-text">
+                            <p style="margin-bottom: 0.7rem;"><strong>PYO SEONGMIN / ピョ ソンミン</strong></p>
+                            <p>日本大学芸術学部、武蔵野美術大学 基礎デザイン学科を経て、現在Accenture Songにてデザイナーとして活動しています。</p>
+                            <p>新しい技術への探究心を原動力に、複雑な課題に新しい解決策を見出すデザイナーです。</p>
+                        </div>
+                        
+                        <div class="tools-list mt-4">
+                            <h4 class="sub-heading">Design Tools</h4>
+                            <p>Figma, Photoshop, Illustrator, After Effects, Premiere Pro</p>
+                            
+                            <h4 class="sub-heading mt-2">AI Tools</h4>
+                            <p>ComfyUI, MidJourney, Runway, ChatGPT, Claude, Gemini, Antigravity</p>
+                        </div>
+                    </div>
+
+                    <!-- Right: Career & Awards -->
+                    <div class="about-career reveal-up" style="transition-delay: 0.15s;">
+                        <h2 class="section-title">Career</h2>
+                        <ul class="career-list">
+                            <li>
+                                <span class="year">2023 — Present</span>
+                                <span class="role"><strong>Accenture Song</strong>, Designer</span>
+                            </li>
+                            <li>
+                                <span class="year">2020 — 2023</span>
+                                <span class="role"><strong>TwoTone</strong>, Design Assistant (Intern)</span>
+                            </li>
+                            <li>
+                                <span class="year">2021 — 2023</span>
+                                <span class="role"><strong>武蔵野美術大学</strong> 基礎デザイン学科</span>
+                            </li>
+                            <li>
+                                <span class="year">2019 — 2021</span>
+                                <span class="role"><strong>日本大学芸術学部</strong> デザイン学科</span>
+                            </li>
+                        </ul>
+
+                        <h2 class="section-title mt-4">Awards & Activities</h2>
+                        <ul class="career-list">
+                            <li>
+                                <span class="year">2025</span>
+                                <span class="role"><a href="https://design-ship.jp/2025/timetable?m=2025/timetable/discussion/nxobotDP" target="_blank" style="text-decoration: underline; color: inherit;"><strong>Designship 2025</strong></a> パネルディスカッション登壇 (AI時代のデザイナーの葛藤)</span>
+                            </li>
+                            <li>
+                                <span class="year">2025</span>
+                                <span class="role"><a href="https://mentree.club/mentor/pyoseongmin" target="_blank" style="text-decoration: underline; color: inherit;"><strong>韓国産業人力公団 / Mentree Japan</strong></a> メンター</span>
+                            </li>
+                            <li>
+                                <span class="year">2023</span>
+                                <span class="role"><strong>武蔵野美術大学 卒業制作展</strong> <strong>優秀賞</strong></span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== EXPERTISE 섹션 ===== -->
+        <section class="section expertise" id="expertise">
+            <div class="container">
+                <div class="section-header reveal-up">
+                    <h2 class="section-title reveal-up">Expertise</h2>
+                    <p class="section-subtitle">AI技術とデザインの架け橋となる4つの専門領域</p>
+                </div>
+
+                <div class="grid-4 expertise-grid">
+                    <div class="grid-card reveal-up">
+                        <div class="card-icon">01</div>
+                        <h3 class="card-title">Generative AI<br>Creative</h3>
+                        <p class="card-desc">ComfyUI、MidJourney、Runwayを駆使した高品質なAIクリエイティブ制作とワークフローの自動化設計。</p>
+                    </div>
+                    
+                    <div class="grid-card reveal-up" style="transition-delay: 0.1s;">
+                        <div class="card-icon">02</div>
+                        <h3 class="card-title">AI Workflow<br>& Tool Design</h3>
+                        <p class="card-desc">マーケターや非デザイナー向けに、AIを用いた業務効率化ツールやエージェント連携UIをプロトタイピング・構築。</p>
+                    </div>
+
+                    <div class="grid-card reveal-up" style="transition-delay: 0.2s;">
+                        <div class="card-icon">03</div>
+                        <h3 class="card-title">UX/UI<br>Design</h3>
+                        <p class="card-desc">徹底したユーザーリサーチに基づいてニーズを可視化し、直感的で美しいインターフェースを設計します。</p>
+                    </div>
+
+                    <div class="grid-card reveal-up" style="transition-delay: 0.3s;">
+                        <div class="card-icon">04</div>
+                        <h3 class="card-title">Design System<br>Build</h3>
+                        <p class="card-desc">コンポーネントとトークンを体系化し、開発から運用まで一貫したデザイン言語を構築。工数を劇的に削減します。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== SELECTED PROJECTS 섹션 ===== -->
+        <section class="section projects" id="projects">
+            <div class="container">
+                <div class="section-header reveal-up">
+                    <h2 class="section-title">Projects</h2>
+                    <p class="section-subtitle">2022 — 2026</p>
+                </div>
+
+                <div class="project-list">
+                    
+                    <!-- Project: Unicharm -->
+                    <article class="project-row reveal-up">
+                        <div class="project-meta">
+                            <span class="project-year">2026</span>
+                            <span class="project-role">AI Strategy</span>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-name">Marketing AI 導入提案</h3>
+                            <div class="project-client">Unicharm</div>
+                            <ul class="project-bullets">
+                                <li>生成AIマーケティング活用提案をリードし、具体的なAI活用ユースケースを提示</li>
+                                <li>AIガイドライン策定およびリスク検討を支援</li>
+                                <li>提案採択により、大規模生成AIマーケティングプロジェクトを受注</li>
+                            </ul>
+                            <div class="project-tags">
+                                <span>AI Guideline</span>
+                                <span>Marketing Strategy</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project: HONDA -->
+                    <article class="project-row reveal-up">
+                        <div class="project-meta">
+                            <span class="project-year">2025</span>
+                            <span class="project-role">AI Tool Design</span>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-name">Marketing AX Project</h3>
+                            <div class="project-client">HONDA</div>
+                            <ul class="project-bullets">
+                                <li>ComfyUIベースのマーケター向け画像生成ツール構築</li>
+                                <li>3Dデータと生成AIを組み合わせたビジュアル生成ワークフローを設計</li>
+                                <li>車両の原型を保持したまま背景やライティングを変更する生成AIパイプラインの実装</li>
+                            </ul>
+                            <div class="project-tags">
+                                <span>ComfyUI</span>
+                                <span>3D Integration</span>
+                                <span>Workflow Design</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project: Asahi -->
+                    <article class="project-row reveal-up">
+                        <div class="project-meta">
+                            <span class="project-year">2025</span>
+                            <span class="project-role">AI Agent</span>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-name">Marketing AI Agent</h3>
+                            <p class="project-client">Asahi</p>
+                            <ul class="project-bullets">
+                                <li>AI Agentからのユーザーインサイトを活用した商品パッケージ生成AIツールを設計</li>
+                                <li>マーケター向けコンセプトビジュアル生成ツールを開発</li>
+                                <li>社内向けトレーニングカリキュラムの作成・ツールの運用保守支援</li>
+                            </ul>
+                            <div class="project-tags">
+                                <span>AI Agent</span>
+                                <span>Package Design</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project: Coke ON -->
+                    <article class="project-row reveal-up">
+                        <div class="project-meta">
+                            <span class="project-year">2024</span>
+                            <span class="project-role">Design System</span>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-name">Coke ON App Design System</h3>
+                            <div class="project-client">Coca-Cola</div>
+                            <ul class="project-bullets">
+                                <li>Photoshop/Adobe XD → Figmaへの全面移行に伴うデザインシステム初期構築</li>
+                                <li>コンポーネント124種・アイコン116種を体系化</li>
+                                <li>全画面をデザインシステムベースで再設計、<strong>デザイン運用工数を80%削減</strong></li>
+                                <li>エンジニアと連携し、トークン運用を前提とした導入・保守を支援</li>
+                            </ul>
+                            <div class="project-tags">
+                                <span>Figma</span>
+                                <span>Component Library</span>
+                                <span>Design Ops</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project: MISUMI -->
+                    <article class="project-row reveal-up">
+                        <div class="project-meta">
+                            <span class="project-year">2024</span>
+                            <span class="project-role">UX/UI Design</span>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-name">Sales Tool Dashboard UI/UX Design</h3>
+                            <div class="project-client">MISUMI</div>
+                            <ul class="project-bullets">
+                                <li>価格・在庫情報を可視化するDashboard UIデザイン</li>
+                            </ul>
+                            <div class="project-tags">
+                                <span>Dashboard</span>
+                                <span>UI/UX</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project: 大同生命 -->
+                    <article class="project-row reveal-up">
+                        <div class="project-meta">
+                            <span class="project-year">2024</span>
+                            <span class="project-role">UX Research</span>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-name">インサイトセールス UXリサーチ</h3>
+                            <div class="project-client">大同生命</div>
+                            <ul class="project-bullets">
+                                <li>ユーザーインタビューを通じてニーズと課題を整理</li>
+                                <li>ペルソナ作成とサービス改善に向けたインサイトを導出</li>
+                            </ul>
+                            <div class="project-tags">
+                                <span>User Research</span>
+                                <span>Persona</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project: Coca-Cola Content -->
+                    <article class="project-row reveal-up">
+                        <div class="project-meta">
+                            <span class="project-year">2023</span>
+                            <span class="project-role">Digital Marketing</span>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-name">Coca-Cola Digital Marketing Content</h3>
+                            <div class="project-client">Coca-Cola</div>
+                            <ul class="project-bullets">
+                                <li>SNS content design（Instagram, Tiktok, X）</li>
+                                <li>Coke ON Campaign LP & Banners</li>
+                                <li>Coca-Cola × NewJeans Promotion LP・チケット・バナーデザイン</li>
+                            </ul>
+                            <div class="project-tags">
+                                <span>SNS Content</span>
+                                <span>Campaign LP</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project: BEAMS -->
+                    <article class="project-row reveal-up">
+                        <div class="project-meta">
+                            <span class="project-year">2022</span>
+                            <span class="project-role">UX/UI Design</span>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-name">We BEAMS EC UI/UX Design</h3>
+                            <div class="project-client">BEAMS</div>
+                            <ul class="project-bullets">
+                                <li>BEAMSのモバイルアプリ「We BEAMS」イメージ検索機能 UIデザイン</li>
+                                <li>BEAMSのECサイトにおける取り置き、取り寄せ機能のUIデザイン</li>
+                            </ul>
+                            <div class="project-tags">
+                                <span>Mobile App</span>
+                                <span>EC Design</span>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== CONTACT 섹션 ===== -->
+        <section class="section contact" id="contact">
+            <div class="container contact-container">
+                <h2 class="contact-title reveal-up">Start a Conversation</h2>
+                <p class="contact-desc reveal-up" style="transition-delay: 0.1s;">プロジェクトの相談やコラボレーションについて、いつでもご連絡ください。</p>
+                
+                <div class="contact-links reveal-up" style="transition-delay: 0.2s;">
+                    <a href="mailto:pyo7284268@gmail.com" class="contact-card">
+                        <span class="contact-label">Email</span>
+                        <span class="contact-val">pyo7284268@gmail.com</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/seongminpyo/" target="_blank" class="contact-card">
+                        <span class="contact-label">LinkedIn</span>
+                        <span class="contact-val">in/seongminpyo</span>
+                    </a>
+                    <a href="https://www.behance.net/seongmin.pyo" target="_blank" class="contact-card">
+                        <span class="contact-label">Behance</span>
+                        <span class="contact-val">behance.net/seongmin.pyo</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-container">
+            <div class="footer-left">
+                © 2026 Seongmin Pyo.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
